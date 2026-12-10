@@ -340,3 +340,23 @@ button.btn-ghost, button.btn-line { background: transparent; }
 .welcome-actions .btn { width: 100%; padding: 1.1rem 1rem; }
 .welcome-x { position: absolute; top: 0.7rem; right: 0.7rem; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 0; background: var(--line); color: var(--text); font-size: 1.4rem; line-height: 1; cursor: pointer; }
 .welcome-x:hover { background: var(--gold); color: var(--ink); }
+
+/* ---------- coal bed ---------- */
+.coalbed { position: relative; height: clamp(54px, 7vw, 96px); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.coalbed::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 320%; pointer-events: none; background: radial-gradient(ellipse 60% 100% at 50% 100%, rgba(255, 106, 31, 0.2), rgba(255, 106, 31, 0) 70%); animation: heat 5s ease-in-out infinite; }
+.coalbed .coal { position: relative; display: block; width: 100%; height: 100%; }
+.coalbed .sparks i { bottom: 40%; }
+.coal .glow, .coal .hot { animation: smoulder 3.4s ease-in-out infinite; }
+.coal .f1 { animation-delay: -0.7s; animation-duration: 2.6s; }
+.coal .f2 { animation-delay: -1.5s; animation-duration: 4.1s; }
+.coal .f3 { animation-delay: -2.2s; animation-duration: 3s; }
+.coal .f4 { animation-delay: -2.9s; animation-duration: 4.6s; }
+.coal .lump polygon:first-child { transition: fill 500ms var(--ease); }
+.coal .lump:hover polygon:first-child { fill: #4a1d0a; }
+.coalbed.is-stoked .glow, .coalbed.is-stoked .hot { animation-duration: 0.5s; }
+.coalbed.is-stoked::before { animation-duration: 0.9s; }
+.coalbed.is-stoked .sparks i { animation-duration: 1.4s; }
+.coalbed-foot { margin-top: var(--space-section); }
+.coalbed + .ticker { position: relative; }
+@keyframes smoulder { 0%, 100% { opacity: 1; } 45% { opacity: 0.45; } 70% { opacity: 0.85; } }
+@keyframes heat { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }

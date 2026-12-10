@@ -209,6 +209,20 @@
     }
   }
 
+  var STOKE_MS = 1800;
+
+  /** Tapping the coal bed stokes it: the embers flare and sparks fly for a moment. */
+  function initCoal() {
+    Array.prototype.forEach.call(document.querySelectorAll(".coalbed"), function (bed) {
+      var timer = 0;
+      bed.addEventListener("click", function () {
+        bed.classList.add("is-stoked");
+        window.clearTimeout(timer);
+        timer = window.setTimeout(function () { bed.classList.remove("is-stoked"); }, STOKE_MS);
+      });
+    });
+  }
+
   var WELCOME_KEY = "kj-welcomed";
 
   /** Every visitor gets a short welcome once per visit; a QR scan (?src=qr) always shows it. */
@@ -245,6 +259,7 @@
   function init() {
     initMenu();
     initWelcome();
+    initCoal();
     initShare();
     initReveal();
     initScrollEffects();
