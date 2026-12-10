@@ -1,98 +1,63 @@
-// Koyla Junction website — renders the menu from window.KJ_MENU and wires search, diet filter and section chips.
+// Koyla Junction website — the menu is already in the HTML; this adds search, diet filter, section chips and motion.
 (function () {
   "use strict";
 
+  var REVEAL_SELECTOR = ".sec-head, .tile, .m-head, .grp, .story-pics, .story-copy > *, .visit-card, .map, .faq-item, .menu-dl";
+  var STAGGER_MS = 70;
+  var MAX_STAGGER_STEPS = 5;
+  var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Common spellings people type, mapped to the spelling the menu uses.
+  var SPELLINGS = {
+    paratha: "parantha", parathas: "parantha", parotha: "parantha", biriyani: "biryani", briyani: "biryani",
+    panner: "paneer", panir: "paneer", chiken: "chicken", chikken: "chicken", kabab: "kebab", kabob: "kebab",
+    kababs: "kebab", tikkas: "tikka", momos: "momo", chowmein: "noodles", chowmin: "noodles", daal: "dal",
+    nan: "naan", lollipop: "drums", coke: "soft", pepsi: "soft", icecream: "ice cream"
+  };
+
+  /** @param {string} query @returns {string[]} lower-case search words in the menu's spelling */
+  function toWords(query) {
+    return query.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ").filter(Boolean).map(function (word) {
+      return SPELLINGS[word] || word;
+    });
+  }
+
+  /** Every word must appear; a plural also matches its singular. @param {string} text @param {string[]} words @returns {boolean} */
+  function matchesWords(text, words) {
+    return words.every(function (word) {
+      if (text.indexOf(word) !== -1) return true;
+      return word.length > 3 && word.slice(-1) === "s" && text.indexOf(word.slice(0, -1)) !== -1;
+    });
+  }
+
   /**
-   * @param {string} tag
-   * @param {string} [className]
-   * @param {string} [text]
-   * @returns {HTMLElement}
+   * Dish name plus the leading word of its section ("Chinese", "Tandoori", "Rice"), as plain lower-case words.
+   * Only the leading word is used so that "biryani" does not pull in every dish under "Rice & Biryani".
+   * @param {HTMLElement} row @returns {string}
    */
-  function el(tag, className, text) {
-    var node = document.createElement(tag);
-    if (className) node.className = className;
-    if (text) node.textContent = text;
-    return node;
+  function headText(row) {
+    var section = row.closest(".m-sec");
+    var lead = section ? section.querySelector("h3").textContent.trim().split(/\s+/)[0] : "";
+    return (row.querySelector(".row-name").textContent + " " + lead).toLowerCase().replace(/[^a-z0-9]+/g, " ");
   }
 
-  /** @param {string} price @returns {string} */
-  function formatPrice(price) {
-    return /^\d/.test(price) ? "₹" + price : price;
-  }
-
-  /** @param {{name:string,price:string,desc:string,mark:string,tag:string}} item @returns {HTMLElement} */
-  function buildRow(item) {
-    var row = el("div", "row");
-    row.dataset.mark = item.mark;
-    row.dataset.text = (item.name + " " + item.desc).toLowerCase();
-    var top = el("div", "row-top");
-    item.mark.split("").forEach(function (m) {
-      var mark = el("i", "mk " + m);
-      mark.setAttribute("role", "img");
-      mark.setAttribute("aria-label", m === "v" ? "Vegetarian" : "Non-vegetarian");
-      top.appendChild(mark);
-    });
-    top.appendChild(el("span", "row-name", item.name));
-    if (item.tag) top.appendChild(el("span", "badge", item.tag));
-    top.appendChild(el("span", "row-price", formatPrice(item.price)));
-    row.appendChild(top);
-    if (item.desc) row.appendChild(el("p", "row-desc", item.desc));
-    return row;
-  }
-
-  /** @param {{photo:string|null,items:Array}} group @returns {HTMLElement} */
-  function buildGroup(group) {
-    var many = group.items.length > 1 ? " many" : "";
-    var card = el("article", "grp" + many + (group.photo ? "" : " no-pic"));
-    if (group.photo) {
-      var pic = el("img", "grp-pic");
-      pic.src = "img/" + group.photo + ".jpg";
-      pic.alt = group.items[0].name;
-      pic.loading = "lazy";
-      pic.width = 104;
-      pic.height = 104;
-      card.appendChild(pic);
-    }
-    var rows = el("div", "rows");
-    group.items.forEach(function (item) { rows.appendChild(buildRow(item)); });
-    card.appendChild(rows);
-    return card;
-  }
-
-  /** @param {{id:string,title:string,note:string,groups:Array}} section @returns {HTMLElement} */
-  function buildSection(section) {
-    var wrap = el("section", "m-sec");
-    wrap.id = "sec-" + section.id;
-    var head = el("header", "m-head");
-    head.appendChild(el("h3", "", section.title));
-    if (section.note) head.appendChild(el("span", "m-note", section.note));
-    wrap.appendChild(head);
-    var groups = el("div", "groups");
-    section.groups.forEach(function (group) { groups.appendChild(buildGroup(group)); });
-    wrap.appendChild(groups);
-    return wrap;
-  }
-
-  /** @param {HTMLElement} root @param {{query:string,diet:string}} state @returns {number} visible rows */
+  /**
+   * Shows the rows that match. Dish names and section titles are tried first; descriptions are only
+   * used when no name matches, so "butter chicken" does not list every curry finished with butter.
+   * @param {HTMLElement} root @param {{words:string[],diet:string}} state @returns {number} visible rows
+   */
   function applyFilter(root, state) {
-    var shown = 0;
-    root.querySelectorAll(".m-sec").forEach(function (sec) {
-      var secShown = 0;
-      sec.querySelectorAll(".grp").forEach(function (grp) {
-        var grpShown = 0;
-        grp.querySelectorAll(".row").forEach(function (row) {
-          var okDiet = state.diet === "all" || row.dataset.mark.indexOf(state.diet) !== -1;
-          var okText = !state.query || row.dataset.text.indexOf(state.query) !== -1;
-          row.hidden = !(okDiet && okText);
-          if (!row.hidden) grpShown += 1;
-        });
-        grp.hidden = grpShown === 0;
-        secShown += grpShown;
-      });
-      sec.hidden = secShown === 0;
-      shown += secShown;
+    var rows = Array.prototype.slice.call(root.querySelectorAll(".row"));
+    var inDiet = rows.filter(function (row) { return state.diet === "all" || row.dataset.mark.indexOf(state.diet) !== -1; });
+    var byName = inDiet.filter(function (row) { return matchesWords(headText(row), state.words); });
+    var visible = byName.length ? byName : inDiet.filter(function (row) { return matchesWords(row.dataset.text, state.words); });
+    rows.forEach(function (row) { row.hidden = visible.indexOf(row) === -1; });
+    root.querySelectorAll(".grp").forEach(function (grp) {
+      grp.hidden = !grp.querySelector(".row:not([hidden])");
+      if (!grp.hidden) grp.classList.add("in");
     });
-    return shown;
+    root.querySelectorAll(".m-sec").forEach(function (sec) { sec.hidden = !sec.querySelector(".row:not([hidden])"); });
+    return visible.length;
   }
 
   /** @param {HTMLElement} cats */
@@ -111,43 +76,145 @@
     document.querySelectorAll(".m-sec").forEach(function (sec) { observer.observe(sec); });
   }
 
-  function init() {
+  function initMenu() {
     var root = document.getElementById("menu-root");
     var cats = document.getElementById("menu-cats");
     var empty = document.getElementById("menu-empty");
     var search = document.getElementById("menu-search");
-    var menu = window.KJ_MENU;
     if (!root || !cats || !empty || !search) return;
-    if (!menu || !Array.isArray(menu.sections)) {
-      empty.hidden = false;
-      empty.textContent = "The menu could not be loaded. Please open the PDF menu below or call us.";
-      return;
-    }
 
-    menu.sections.forEach(function (section) {
-      root.appendChild(buildSection(section));
-      var chip = el("a", "chip", section.title);
-      chip.href = "#sec-" + section.id;
-      cats.appendChild(chip);
-    });
-
-    var state = { query: "", diet: "all" };
+    var count = document.getElementById("menu-count");
+    var clear = document.getElementById("menu-clear");
+    var state = { words: [], diet: "all" };
     function refresh(next) {
       state = Object.assign({}, state, next);
-      empty.hidden = applyFilter(root, state) > 0;
+      var shown = applyFilter(root, state);
+      var filtering = state.words.length > 0 || state.diet !== "all";
+      empty.hidden = shown > 0;
+      if (count) {
+        count.hidden = !filtering || shown === 0;
+        count.textContent = shown + (shown === 1 ? " dish" : " dishes") + " found";
+      }
+      if (clear) clear.hidden = search.value === "";
       cats.querySelectorAll(".chip").forEach(function (chip) {
         var target = document.getElementById(chip.getAttribute("href").slice(1));
         chip.hidden = !target || target.hidden;
       });
     }
-    search.addEventListener("input", function () { refresh({ query: search.value.trim().toLowerCase() }); });
+    function runSearch() {
+      refresh({ words: toWords(search.value) });
+      var url = new URL(window.location.href);
+      if (search.value.trim()) url.searchParams.set("q", search.value.trim());
+      else url.searchParams.delete("q");
+      window.history.replaceState(null, "", url);
+    }
+    search.addEventListener("input", runSearch);
+    search.addEventListener("keydown", function (event) {
+      if (event.key === "Enter") { event.preventDefault(); root.scrollIntoView({ block: "start" }); search.blur(); }
+      if (event.key === "Escape") { search.value = ""; runSearch(); }
+    });
+    if (clear) clear.addEventListener("click", function () { search.value = ""; runSearch(); search.focus(); });
+    var initialQuery = new URLSearchParams(window.location.search).get("q");
+    if (initialQuery) { search.value = initialQuery.slice(0, 60); runSearch(); }
     document.querySelectorAll(".diet .chip").forEach(function (button) {
       button.addEventListener("click", function () {
-        document.querySelectorAll(".diet .chip").forEach(function (other) { other.classList.toggle("is-on", other === button); });
+        document.querySelectorAll(".diet .chip").forEach(function (other) {
+          other.classList.toggle("is-on", other === button);
+          other.setAttribute("aria-pressed", String(other === button));
+        });
         refresh({ diet: button.dataset.diet || "all" });
       });
     });
     watchActiveSection(cats);
+  }
+
+  /** Fade and lift blocks into place as they scroll into view. */
+  function initReveal() {
+    var blocks = document.querySelectorAll(REVEAL_SELECTOR);
+    if (reducedMotion || !("IntersectionObserver" in window)) return;
+    document.documentElement.classList.add("motion");
+    var observer = new IntersectionObserver(function (entries) {
+      var step = 0;
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.style.setProperty("--delay", Math.min(step, MAX_STAGGER_STEPS) * STAGGER_MS + "ms");
+        entry.target.classList.add("in");
+        observer.unobserve(entry.target);
+        step += 1;
+      });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    blocks.forEach(function (block) {
+      block.classList.add("reveal");
+      observer.observe(block);
+    });
+  }
+
+  /** Scroll progress bar, compact header and a gentle parallax on the hero plates. */
+  function initScrollEffects() {
+    var root = document.documentElement;
+    var nav = document.querySelector(".nav");
+    var ticking = false;
+    function update() {
+      var max = root.scrollHeight - window.innerHeight;
+      root.style.setProperty("--progress", max > 0 ? String(window.scrollY / max) : "0");
+      if (!reducedMotion) root.style.setProperty("--sy", String(Math.min(window.scrollY, window.innerHeight)));
+      if (nav) nav.classList.toggle("is-scrolled", window.scrollY > 40);
+      ticking = false;
+    }
+    window.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }, { passive: true });
+    update();
+  }
+
+  /** Signature tiles lean towards the pointer. */
+  function initTilt() {
+    if (reducedMotion || !window.matchMedia("(hover: hover)").matches) return;
+    document.querySelectorAll(".tile").forEach(function (tile) {
+      tile.addEventListener("pointermove", function (event) {
+        var box = tile.getBoundingClientRect();
+        tile.style.setProperty("--rx", ((event.clientY - box.top) / box.height - 0.5) * -6 + "deg");
+        tile.style.setProperty("--ry", ((event.clientX - box.left) / box.width - 0.5) * 6 + "deg");
+      });
+      tile.addEventListener("pointerleave", function () {
+        tile.style.setProperty("--rx", "0deg");
+        tile.style.setProperty("--ry", "0deg");
+      });
+    });
+  }
+
+  /** Native share sheet where the browser has one, plus copy-link with a visible confirmation. */
+  function initShare() {
+    var shareUrl = window.location.origin + window.location.pathname;
+    var status = document.getElementById("share-status");
+    var nativeButton = document.getElementById("share-native");
+    var copyButton = document.getElementById("share-copy");
+    function say(message) { if (status) status.textContent = message; }
+    if (nativeButton && navigator.share) {
+      nativeButton.hidden = false;
+      nativeButton.addEventListener("click", function () {
+        navigator.share({ title: "Koyla Junction", text: "Koyla Junction — menu and location", url: shareUrl })
+          .catch(function (error) { if (error && error.name !== "AbortError") say("Could not open sharing. Use Copy link instead."); });
+      });
+    }
+    if (copyButton) {
+      copyButton.addEventListener("click", function () {
+        if (!navigator.clipboard) { say("Copy this link: " + shareUrl); return; }
+        navigator.clipboard.writeText(shareUrl)
+          .then(function () { say("Link copied."); })
+          .catch(function () { say("Copy this link: " + shareUrl); });
+      });
+    }
+  }
+
+  function init() {
+    initMenu();
+    initShare();
+    initReveal();
+    initScrollEffects();
+    initTilt();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
