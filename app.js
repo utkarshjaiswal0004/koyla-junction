@@ -1,4 +1,4 @@
-// Koyla Junction website — the menu is already in the HTML; this adds search, diet filter, section chips and motion.
+// Koyla Junction website, the menu is already in the HTML; this adds search, diet filter, section chips and motion.
 (function () {
   "use strict";
 
@@ -195,7 +195,7 @@
     if (nativeButton && navigator.share) {
       nativeButton.hidden = false;
       nativeButton.addEventListener("click", function () {
-        navigator.share({ title: "Koyla Junction", text: "Koyla Junction — menu and location", url: shareUrl })
+        navigator.share({ title: "Koyla Junction", text: "Koyla Junction menu and location", url: shareUrl })
           .catch(function (error) { if (error && error.name !== "AbortError") say("Could not open sharing. Use Copy link instead."); });
       });
     }
@@ -209,13 +209,28 @@
     }
   }
 
-  /** People arriving from the printed QR code (?src=qr) get a short welcome with the three things they usually want. */
+  var WELCOME_KEY = "kj-welcomed";
+
+  /** Every visitor gets a short welcome once per visit; a QR scan (?src=qr) always shows it. */
   function initWelcome() {
     var dialog = document.getElementById("welcome");
     var url = new URL(window.location.href);
-    if (!dialog || url.searchParams.get("src") !== "qr" || typeof dialog.showModal !== "function") return;
-    url.searchParams.delete("src");
-    window.history.replaceState(null, "", url);
+    if (!dialog || typeof dialog.showModal !== "function") return;
+    var fromQr = url.searchParams.get("src") === "qr";
+    var seen = false;
+    try {
+      seen = window.sessionStorage.getItem(WELCOME_KEY) === "1";
+      window.sessionStorage.setItem(WELCOME_KEY, "1");
+    } catch (error) {
+      seen = false; // private browsing can block storage; showing the welcome again is harmless
+    }
+    if (!fromQr && seen) return;
+    if (fromQr) {
+      var kicker = document.getElementById("welcome-kicker");
+      if (kicker) kicker.textContent = "Thanks for scanning";
+      url.searchParams.delete("src");
+      window.history.replaceState(null, "", url);
+    }
     dialog.showModal();
     dialog.addEventListener("click", function (event) {
       var closer = event.target.closest("[data-close]");

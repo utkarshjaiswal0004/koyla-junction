@@ -17,177 +17,177 @@ Prices are in Indian rupees. Two prices mean half / full, or veg / non-veg where
 ## Menu
 
 ### Tandoori · Veg
-- Subz-e-Seekh Kebab (V): ₹299 — Minced assorted vegetables on a skewer, cooked in the clay oven, served with mint chutney
-- Smoked Mushroom Tikka (V): ₹299 — Hung-curd marinated mushrooms with chef's special Indian spices, cooked on the charcoal grill, served with mint sauce & salad
-- Achari Mushroom Tikka (V): ₹299 — Mushrooms marinated in achari masala & hung curd, cooked in the clay oven, served with mint chutney & salad
-- Mushroom Kurkuri (V): ₹299 — Crispy mushrooms stuffed with cheese, bell pepper, cilantro & chilli in a flour batter, served with mint sauce & salad
-- Hara Bhara Kebab (V): ₹299 — Crispy patty of minced assorted vegetables, potato & Indian spices, served with mint chutney & salad
-- Papadam Dahi Kebab (V): ₹299 — Pan-seared kebab of hung curd mixed with aromatic spices, served with mint sauce & salad
-- Afghani Soya Chaap (V): ₹299 — Chaap marinated with cashew nut, cream & cheese, cooked on charcoal, tossed with cream & onion, served with mint chutney
-- Teekha Soya Chaap (V): ₹299 — Yogurt-marinated chaap with Indian spices, cooked on charcoal, served with mint chutney & salad
-- Achari Soya Chaap (V): ₹299 — Chaap marinated in achari masala & hung curd, cooked in the clay oven, served with mint chutney & salad
-- Bagichi Paneer Tikka (V): ₹329 — Cottage cheese stuffed with mint & cheese in a hung-curd marinade, cooked in the clay oven with shashlik, served with mint chutney & salad
-- Achari Paneer Tikka (V): ₹329 — Cottage cheese marinated in achari masala & hung curd, cooked in the clay oven, served with mint chutney & salad
-- Malai Paneer Tikka (V): ₹349 — Cottage cheese in a cream, cheese & cashew nut marinade, cooked in the clay oven with shashlik, served with mint chutney & salad
-- Malai Broccoli (V): ₹349 — Broccoli florets marinated with cashew nut, cheese, cream & Indian spices, cooked on the charcoal grill, served with mint chutney & salad
-- Tandoori Kebab Platter Veg (V): ₹899 — An assortment of paneer tikka, dahi ke kebab, tandoori mushroom & malai chaap, served with mint chutney & onion salad
+- Subz-e-Seekh Kebab (V): ₹299. Minced assorted vegetables on a skewer, cooked in the clay oven, served with mint chutney
+- Smoked Mushroom Tikka (V): ₹299. Hung-curd marinated mushrooms with chef's special Indian spices, cooked on the charcoal grill, served with mint sauce & salad
+- Achari Mushroom Tikka (V): ₹299. Mushrooms marinated in achari masala & hung curd, cooked in the clay oven, served with mint chutney & salad
+- Mushroom Kurkuri (V): ₹299. Crispy mushrooms stuffed with cheese, bell pepper, cilantro & chilli in a flour batter, served with mint sauce & salad
+- Hara Bhara Kebab (V): ₹299. Crispy patty of minced assorted vegetables, potato & Indian spices, served with mint chutney & salad
+- Papadam Dahi Kebab (V): ₹299. Pan-seared kebab of hung curd mixed with aromatic spices, served with mint sauce & salad
+- Afghani Soya Chaap (V): ₹299. Chaap marinated with cashew nut, cream & cheese, cooked on charcoal, tossed with cream & onion, served with mint chutney
+- Teekha Soya Chaap (V): ₹299. Yogurt-marinated chaap with Indian spices, cooked on charcoal, served with mint chutney & salad
+- Achari Soya Chaap (V): ₹299. Chaap marinated in achari masala & hung curd, cooked in the clay oven, served with mint chutney & salad
+- Bagichi Paneer Tikka (V): ₹329. Cottage cheese stuffed with mint & cheese in a hung-curd marinade, cooked in the clay oven with shashlik, served with mint chutney & salad
+- Achari Paneer Tikka (V): ₹329. Cottage cheese marinated in achari masala & hung curd, cooked in the clay oven, served with mint chutney & salad
+- Malai Paneer Tikka (V): ₹349. Cottage cheese in a cream, cheese & cashew nut marinade, cooked in the clay oven with shashlik, served with mint chutney & salad
+- Malai Broccoli (V): ₹349. Broccoli florets marinated with cashew nut, cheese, cream & Indian spices, cooked on the charcoal grill, served with mint chutney & salad
+- Tandoori Kebab Platter Veg (V): ₹899. An assortment of paneer tikka, dahi ke kebab, tandoori mushroom & malai chaap, served with mint chutney & onion salad
 
 ### Tandoori · Non-Veg
-- Charcoal Chicken Tikka (NV): ₹469 — Yogurt-marinated chunks of chicken with Indian spices, cooked on the charcoal grill
-- Murg Malai Tikka (NV): ₹489 — Cream, cheese & cashew nut marinated chicken chunks, cooked on the charcoal grill, tossed with cream, served with mint sauce & salad
-- Kalimirch Chicken Tikka (NV): ₹489 — Cream, cheese & cracked black pepper marinated chicken chunks, cooked on the charcoal grill, served with mint sauce & salad
-- Afghani Chicken Tikka (NV): ₹489 — Cream, cheese & cashew nut marinated chicken chunks, cooked on the charcoal grill, tossed with cream & onion, served with mint sauce & salad
-- Achari Chicken Tikka (NV): ₹489 — Chicken chunks marinated in achari masala & hung curd, cooked in the clay oven, served with mint chutney & salad
-- Tandoori Chicken Wings (NV): ₹469 — Chicken wings in a hung-curd marinade with Indian spices, cooked on the charcoal grill, served with mint chutney & salad
-- Afghani Chicken Seekh Kebab (NV): ₹489 — Tender minced chicken seekh kebab with Indian spices, cooked in the clay oven, tossed with cream & onion, served with mint chutney & salad
-- Tandoori Chicken (Half / Full) (NV): ₹359 / 599 — Baby chicken marinated with tandoori spices, cooked in the clay oven, served with curry
-- Crispy Chicken Pakora (NV): ₹489 — Crispy fried chicken chunks marinated with Amritsari spice and coated with gram flour, served with mint chutney & salad
-- Mutton Seekh Kebab (NV): ₹589 — Tender mutton seekh cooked in the clay oven
-- Crispy Chicken Wings Peri Peri (NV): ₹469 — Crunchy fried chicken wings served with chilli mayo
-- Crunchy Chicken Popcorn (NV): ₹469 — Crispy-style chicken chunks served with chilli mayo
-- Tandoori Kebab Platter Non-Veg (NV): ₹1029 — Chicken tikka, malai tikka, fish tikka & chicken seekh kebab, served with mint chutney & onion salad
+- Charcoal Chicken Tikka (NV): ₹469. Yogurt-marinated chunks of chicken with Indian spices, cooked on the charcoal grill
+- Murg Malai Tikka (NV): ₹489. Cream, cheese & cashew nut marinated chicken chunks, cooked on the charcoal grill, tossed with cream, served with mint sauce & salad
+- Kalimirch Chicken Tikka (NV): ₹489. Cream, cheese & cracked black pepper marinated chicken chunks, cooked on the charcoal grill, served with mint sauce & salad
+- Afghani Chicken Tikka (NV): ₹489. Cream, cheese & cashew nut marinated chicken chunks, cooked on the charcoal grill, tossed with cream & onion, served with mint sauce & salad
+- Achari Chicken Tikka (NV): ₹489. Chicken chunks marinated in achari masala & hung curd, cooked in the clay oven, served with mint chutney & salad
+- Tandoori Chicken Wings (NV): ₹469. Chicken wings in a hung-curd marinade with Indian spices, cooked on the charcoal grill, served with mint chutney & salad
+- Afghani Chicken Seekh Kebab (NV): ₹489. Tender minced chicken seekh kebab with Indian spices, cooked in the clay oven, tossed with cream & onion, served with mint chutney & salad
+- Tandoori Chicken (Half / Full) (NV): ₹359 / 599. Baby chicken marinated with tandoori spices, cooked in the clay oven, served with curry
+- Crispy Chicken Pakora (NV): ₹489. Crispy fried chicken chunks marinated with Amritsari spice and coated with gram flour, served with mint chutney & salad
+- Mutton Seekh Kebab (NV): ₹589. Tender mutton seekh cooked in the clay oven
+- Crispy Chicken Wings Peri Peri (NV): ₹469. Crunchy fried chicken wings served with chilli mayo
+- Crunchy Chicken Popcorn (NV): ₹469. Crispy-style chicken chunks served with chilli mayo
+- Tandoori Kebab Platter Non-Veg (NV): ₹1029. Chicken tikka, malai tikka, fish tikka & chicken seekh kebab, served with mint chutney & onion salad
 
 ### Fish Starters
-- Fish Ajwaini Tikka (NV): ₹499 — Chunks of fish marinated with Indian spices, served with mint chutney & salad
-- Fish Amritsari (NV): ₹499 — Crispy fried fish marinated with Amritsari spice and coated with gram flour, served with mint chutney & salad
-- Chilli Fish (NV): ₹549 — Crispy chunks of fish tossed with onion, garlic & chilli sauce
-- Lemon Fish (NV): ₹549 — Crispy fish tossed with cilantro, garlic, peanut, lemon & pepper
-- Butter Garlic Fish (NV): ₹549 — Crispy fish tossed in butter garlic sauce
+- Fish Ajwaini Tikka (NV): ₹499. Chunks of fish marinated with Indian spices, served with mint chutney & salad
+- Fish Amritsari (NV): ₹499. Crispy fried fish marinated with Amritsari spice and coated with gram flour, served with mint chutney & salad
+- Chilli Fish (NV): ₹549. Crispy chunks of fish tossed with onion, garlic & chilli sauce
+- Lemon Fish (NV): ₹549. Crispy fish tossed with cilantro, garlic, peanut, lemon & pepper
+- Butter Garlic Fish (NV): ₹549. Crispy fish tossed in butter garlic sauce
 
 ### Main Course · Veg (Half / Full)
-- Lahsooni Dal Tadka (Yellow Dal Tadka) (V): ₹259 / 359 — Husked yellow lentils tempered in butter with tomatoes, onion, green chilli & coriander
-- Dal Bukhara (V): ₹279 / 399 — 24-hour slow-cooked black urad dal with rajmah, finished with cream & butter
-- Dal Makhani (V): ₹279 / 399 — A combination of lentils slow cooked with chef's special spices & finished with butter
-- K.J Special Smoky Dal Makhani (V): ₹289 / 399 — A combination of lentils slow cooked with cream & butter, finished with a burnt garlic tadka
-- Shahi Paneer (V): ₹289 / 399 — Cottage cheese in a creamy cashew nut & tomato gravy
-- Kadhai Paneer (V): ₹289 / 399 — Baton-cut paneer, bell pepper, onion & tomato simmered with kadhai spices
-- Paneer Tikka Butter Masala (V): ₹289 / 399 — Paneer tikka cooked in chop masala gravy with onion & capsicum, finished with cream
-- Paneer Lababdar (V): ₹289 / 399 — Cottage cheese cooked in tangy tomato gravy with Indian spices
-- Matar Paneer Masala (V): ₹289 / 399 — Cottage cheese & green peas cooked in tangy onion tomato gravy with Indian spices, finished with cream & butter
-- Methi Malai Paneer (V): ₹289 / 399 — Cottage cheese cooked in a rich, creamy cashew nut gravy, finished with methi, cream & butter
-- Malai Kofta (V): ₹399 — Soft dumplings of khoya, cottage cheese & nuts cooked in white gravy
-- Khumb Do Pyaaza (V): ₹289 / 399 — Mushroom, onion & capsicum tossed in chop masala gravy, finished with cream & butter
-- Mushroom Methi Malai Matar (V): ₹289 / 399 — Mushroom & matar cooked in a creamy cashew nut gravy, finished with methi, cream & butter
-- Subz Khada Masala (V): ₹269 / 399 — Assorted vegetables cooked in kadhai masala, finished with coriander & butter
-- Chana Masala (V): ₹289 / 399 — Chatpate chole cooked in onion tomato gravy, finished with coriander
-- Tandoori Soya Chaap Masala (V): ₹289 / 399 — Soya chaap simmered in chef's special sauce
-- Jeera Aloo (V): ₹299 — Boiled potato tossed with cumin, ginger, green chilli, coriander & Indian spices
+- Lahsooni Dal Tadka (Yellow Dal Tadka) (V): ₹259 / 359. Husked yellow lentils tempered in butter with tomatoes, onion, green chilli & coriander
+- Dal Bukhara (V): ₹279 / 399. 24-hour slow-cooked black urad dal with rajmah, finished with cream & butter
+- Dal Makhani (V): ₹279 / 399. A combination of lentils slow cooked with chef's special spices & finished with butter
+- K.J Special Smoky Dal Makhani (V): ₹289 / 399. A combination of lentils slow cooked with cream & butter, finished with a burnt garlic tadka
+- Shahi Paneer (V): ₹289 / 399. Cottage cheese in a creamy cashew nut & tomato gravy
+- Kadhai Paneer (V): ₹289 / 399. Baton-cut paneer, bell pepper, onion & tomato simmered with kadhai spices
+- Paneer Tikka Butter Masala (V): ₹289 / 399. Paneer tikka cooked in chop masala gravy with onion & capsicum, finished with cream
+- Paneer Lababdar (V): ₹289 / 399. Cottage cheese cooked in tangy tomato gravy with Indian spices
+- Matar Paneer Masala (V): ₹289 / 399. Cottage cheese & green peas cooked in tangy onion tomato gravy with Indian spices, finished with cream & butter
+- Methi Malai Paneer (V): ₹289 / 399. Cottage cheese cooked in a rich, creamy cashew nut gravy, finished with methi, cream & butter
+- Malai Kofta (V): ₹399. Soft dumplings of khoya, cottage cheese & nuts cooked in white gravy
+- Khumb Do Pyaaza (V): ₹289 / 399. Mushroom, onion & capsicum tossed in chop masala gravy, finished with cream & butter
+- Mushroom Methi Malai Matar (V): ₹289 / 399. Mushroom & matar cooked in a creamy cashew nut gravy, finished with methi, cream & butter
+- Subz Khada Masala (V): ₹269 / 399. Assorted vegetables cooked in kadhai masala, finished with coriander & butter
+- Chana Masala (V): ₹289 / 399. Chatpate chole cooked in onion tomato gravy, finished with coriander
+- Tandoori Soya Chaap Masala (V): ₹289 / 399. Soya chaap simmered in chef's special sauce
+- Jeera Aloo (V): ₹299. Boiled potato tossed with cumin, ginger, green chilli, coriander & Indian spices
 
 ### Main Course · Non-Veg (Half / Full)
-- Chicken Tikka Masala (Boneless) (NV): ₹429 / 699 — Clay-oven chicken chunks tossed in tomato & onion gravy
-- Butter Chicken (Boneless) (NV): ₹429 / 699 — Boneless chicken cooked in the clay oven, simmered in a rich tomato & cream gravy
-- Butter Chicken (With Bone) (NV): ₹429 / 699 — Tandoori chicken cooked in the clay oven, simmered in a rich tomato & cream gravy
-- Rara Chicken (With Bone) (NV): ₹429 / 699 — A combination of minced chicken & tandoori chicken cooked in chop masala gravy, finished with cilantro & ginger
-- Tawa Chicken (With Bone) (NV): ₹429 / 699 — Tandoori chicken cooked in the clay oven, simmered in a rich tomato & chop masala gravy with Indian spices
-- K.J Special Changezi Chicken (With Bone) (NV): ₹429 / 699 — Chicken simmered in onion tomato gravy with Indian spices, finished with cilantro
-- Irani Chicken (With Bone) (NV): ₹429 / 699 — Chicken simmered in a creamy cashew gravy with Indian whole spices, finished with butter & cream
-- Lemon Chicken (With Bone) (NV): ₹429 / 699 — Roasted chicken cooked in a creamy lemon gravy with onion & chilli, finished with butter
-- Kadhai Murg (With Bone) (NV): ₹429 / 699 — Chicken cooked with bell pepper, onion & tomato, finished with kadhai gravy
-- Chicken Lababdar (With Bone) (NV): ₹429 / 699 — Chicken on the bone cooked in tangy onion tomato gravy with Indian spices
-- Dhaba Style Chicken Curry (With Bone) (NV): ₹429 / 699 — Home-style chicken on the bone cooked in onion tomato gravy with secret spices
-- Mutton Rogan Josh (NV): ₹549 / 799 — Slow-cooked lamb in onion tomato gravy with Indian spices
-- Rara Mutton (NV): ₹589 / 849 — A combination of minced mutton & mutton on the bone cooked in chop masala gravy, finished with cilantro & ginger
-- Champaran Handi Mutton (NV): ₹999 — Lamb cooked in onion tomato gravy with Indian spices in a dum-cooked handi
-- Handi Chicken Champaran (NV): ₹799 — Chicken cooked in a dum pukht handi on charcoal with Indian spices & onion tomato gravy
-- Egg Curry (NV): ₹299 — Hard-boiled eggs simmered in chop masala tomato curry with Indian spices
+- Chicken Tikka Masala (Boneless) (NV): ₹429 / 699. Clay-oven chicken chunks tossed in tomato & onion gravy
+- Butter Chicken (Boneless) (NV): ₹429 / 699. Boneless chicken cooked in the clay oven, simmered in a rich tomato & cream gravy
+- Butter Chicken (With Bone) (NV): ₹429 / 699. Tandoori chicken cooked in the clay oven, simmered in a rich tomato & cream gravy
+- Rara Chicken (With Bone) (NV): ₹429 / 699. A combination of minced chicken & tandoori chicken cooked in chop masala gravy, finished with cilantro & ginger
+- Tawa Chicken (With Bone) (NV): ₹429 / 699. Tandoori chicken cooked in the clay oven, simmered in a rich tomato & chop masala gravy with Indian spices
+- K.J Special Changezi Chicken (With Bone) (NV): ₹429 / 699. Chicken simmered in onion tomato gravy with Indian spices, finished with cilantro
+- Irani Chicken (With Bone) (NV): ₹429 / 699. Chicken simmered in a creamy cashew gravy with Indian whole spices, finished with butter & cream
+- Lemon Chicken (With Bone) (NV): ₹429 / 699. Roasted chicken cooked in a creamy lemon gravy with onion & chilli, finished with butter
+- Kadhai Murg (With Bone) (NV): ₹429 / 699. Chicken cooked with bell pepper, onion & tomato, finished with kadhai gravy
+- Chicken Lababdar (With Bone) (NV): ₹429 / 699. Chicken on the bone cooked in tangy onion tomato gravy with Indian spices
+- Dhaba Style Chicken Curry (With Bone) (NV): ₹429 / 699. Home-style chicken on the bone cooked in onion tomato gravy with secret spices
+- Mutton Rogan Josh (NV): ₹549 / 799. Slow-cooked lamb in onion tomato gravy with Indian spices
+- Rara Mutton (NV): ₹589 / 849. A combination of minced mutton & mutton on the bone cooked in chop masala gravy, finished with cilantro & ginger
+- Champaran Handi Mutton (NV): ₹999. Lamb cooked in onion tomato gravy with Indian spices in a dum-cooked handi
+- Handi Chicken Champaran (NV): ₹799. Chicken cooked in a dum pukht handi on charcoal with Indian spices & onion tomato gravy
+- Egg Curry (NV): ₹299. Hard-boiled eggs simmered in chop masala tomato curry with Indian spices
 
 ### Rice & Biryani
 - Steam Rice (V): ₹159
 - Jeera Rice (V): ₹189
 - Peas Pulao (V): ₹199
-- Vegetable Biryani (V): ₹349 — Dum rice cooked with veggies & Indian whole spices, served with raita & papad
-- Chicken Biryani (NV): ₹449 — Dum rice cooked with chicken & Indian whole spices, served with raita & papad
-- Mutton Biryani (NV): ₹599 — Dum rice cooked with mutton & Indian whole spices, served with raita & papad
+- Vegetable Biryani (V): ₹349. Dum rice cooked with veggies & Indian whole spices, served with raita & papad
+- Chicken Biryani (NV): ₹449. Dum rice cooked with chicken & Indian whole spices, served with raita & papad
+- Mutton Biryani (NV): ₹599. Dum rice cooked with mutton & Indian whole spices, served with raita & papad
 
 ### Chinese Starters · Veg
-- Crispy Corn Chilli Pepper (V): ₹299 — Crispy fried corn tossed with pepper, bell pepper & seasoning
-- Wok Tossed Chilli Paneer (V): ₹349 — Fried cottage cheese chunks tossed with onion, capsicum & hot garlic sauce
-- Chilli Mushroom (V): ₹349 — Crispy mushrooms tossed with onion, capsicum, garlic, chilli, cilantro & hot garlic sauce
-- Veg Manchurian (Dry / Gravy) (V): ₹299 — Crispy assorted vegetable balls tossed with garlic, ginger, bell pepper & chilli garlic sauce
-- Crispy Spring Roll (V): ₹299 — Cabbage, carrot, onion & capsicum tossed with ginger, garlic & chilli, rolled in a rice sheet, served with hot garlic sauce
-- Paneer 65 (V): ₹349 — Andhra-style paneer tossed in a curd, chilli & curry leaf sauce
-- Chilli Potato (V): ₹249 — Crispy potato fingers tossed with onion & capsicum in hot garlic sauce
-- Honey Chilli Potato (V): ₹249 — Crispy potato fingers tossed in honey chilli sauce
-- Honey Chilli Cauliflower (V): ₹249 — Crispy cauliflower tossed in honey chilli sauce, finished with sesame seeds
+- Crispy Corn Chilli Pepper (V): ₹299. Crispy fried corn tossed with pepper, bell pepper & seasoning
+- Wok Tossed Chilli Paneer (V): ₹349. Fried cottage cheese chunks tossed with onion, capsicum & hot garlic sauce
+- Chilli Mushroom (V): ₹349. Crispy mushrooms tossed with onion, capsicum, garlic, chilli, cilantro & hot garlic sauce
+- Veg Manchurian (Dry / Gravy) (V): ₹299. Crispy assorted vegetable balls tossed with garlic, ginger, bell pepper & chilli garlic sauce
+- Crispy Spring Roll (V): ₹299. Cabbage, carrot, onion & capsicum tossed with ginger, garlic & chilli, rolled in a rice sheet, served with hot garlic sauce
+- Paneer 65 (V): ₹349. Andhra-style paneer tossed in a curd, chilli & curry leaf sauce
+- Chilli Potato (V): ₹249. Crispy potato fingers tossed with onion & capsicum in hot garlic sauce
+- Honey Chilli Potato (V): ₹249. Crispy potato fingers tossed in honey chilli sauce
+- Honey Chilli Cauliflower (V): ₹249. Crispy cauliflower tossed in honey chilli sauce, finished with sesame seeds
 
 ### Chinese Starters · Non-Veg (Half / Full)
-- Chilli Chicken (Boneless) (NV): ₹369 / 649 — Crispy chunks of chicken tossed with onion & capsicum in spicy hot garlic sauce
-- Chilli Chicken (With Bone) (NV): ₹369 / 649 — Crispy chunks of chicken tossed with onion & capsicum in spicy hot garlic sauce
-- Cilantro Chicken (NV): ₹369 / 649 — Crispy shredded chicken tossed with onion, garlic, ginger, bell pepper, cilantro, chilli & pepper, finished with peanuts
-- Drums of Heaven (NV): ₹369 / 649 — Crispy chicken wings tossed with bell pepper, onion, ginger & garlic in hot garlic sauce
-- Chicken Salt & Pepper (NV): ₹369 / 649 — Crispy chunks of chicken tossed with ginger, garlic, onion, bell pepper, salt & crushed pepper
-- Lemon Garlic Chicken (NV): ₹369 / 649 — Crispy chicken chunks tossed with garlic, onion & bell pepper, finished with lemon juice
-- Chicken 65 (NV): ₹369 / 649 — Andhra-style crispy chicken chunks tossed with bell pepper & onion in a curd, chilli & curry leaf sauce
+- Chilli Chicken (Boneless) (NV): ₹369 / 649. Crispy chunks of chicken tossed with onion & capsicum in spicy hot garlic sauce
+- Chilli Chicken (With Bone) (NV): ₹369 / 649. Crispy chunks of chicken tossed with onion & capsicum in spicy hot garlic sauce
+- Cilantro Chicken (NV): ₹369 / 649. Crispy shredded chicken tossed with onion, garlic, ginger, bell pepper, cilantro, chilli & pepper, finished with peanuts
+- Drums of Heaven (NV): ₹369 / 649. Crispy chicken wings tossed with bell pepper, onion, ginger & garlic in hot garlic sauce
+- Chicken Salt & Pepper (NV): ₹369 / 649. Crispy chunks of chicken tossed with ginger, garlic, onion, bell pepper, salt & crushed pepper
+- Lemon Garlic Chicken (NV): ₹369 / 649. Crispy chicken chunks tossed with garlic, onion & bell pepper, finished with lemon juice
+- Chicken 65 (NV): ₹369 / 649. Andhra-style crispy chicken chunks tossed with bell pepper & onion in a curd, chilli & curry leaf sauce
 
 ### Chinese Mains · Veg
-- Veg Manchurian Gravy (V): ₹299 — Assorted vegetable balls tossed in hot garlic sauce
-- Cheese Chilli Gravy (V): ₹349 — Crispy paneer tossed with onion & capsicum, served in chilli garlic sauce
-- Chilli Mushroom Gravy (V): ₹349 — Crispy mushrooms tossed with onion & capsicum, served in chilli garlic sauce
+- Veg Manchurian Gravy (V): ₹299. Assorted vegetable balls tossed in hot garlic sauce
+- Cheese Chilli Gravy (V): ₹349. Crispy paneer tossed with onion & capsicum, served in chilli garlic sauce
+- Chilli Mushroom Gravy (V): ₹349. Crispy mushrooms tossed with onion & capsicum, served in chilli garlic sauce
 - Veg Hakka Noodles (V): ₹249
 - Chilli Garlic Noodles (V): ₹259
 - Fried Rice (V): ₹229
 - Chilli Garlic Fried Rice (V): ₹249
 
 ### Chinese Mains · Non-Veg
-- Chilli Chicken Gravy (NV): ₹599 — Crispy chicken tossed with veggies, finished with hot garlic sauce
-- Lemon Garlic Chicken (NV): ₹599 — Crispy chicken tossed in garlic lemon sauce with veggies
-- Shredded Chicken in Oyster Sauce (NV): ₹599 — Stir-fried diced chicken tossed with veggies in hot garlic oyster sauce
+- Chilli Chicken Gravy (NV): ₹599. Crispy chicken tossed with veggies, finished with hot garlic sauce
+- Lemon Garlic Chicken (NV): ₹599. Crispy chicken tossed in garlic lemon sauce with veggies
+- Shredded Chicken in Oyster Sauce (NV): ₹599. Stir-fried diced chicken tossed with veggies in hot garlic oyster sauce
 - Chicken Hakka Noodles (NV): ₹349
 - Chilli Garlic Noodles Chicken (NV): ₹359
 - Fried Rice Chicken (NV): ₹329
 - Chilli Garlic Fried Rice Chicken (NV): ₹349
 
 ### Fish Mains
-- Wok Fried Fish in Hot Garlic Sauce (NV): ₹499 — Diced fish tossed with garlic & chilli, finished with oyster chilli sauce
-- Crispy Fish in Black Pepper Sauce (NV): ₹499 — Crispy fried fish tossed in black pepper sauce
+- Wok Fried Fish in Hot Garlic Sauce (NV): ₹499. Diced fish tossed with garlic & chilli, finished with oyster chilli sauce
+- Crispy Fish in Black Pepper Sauce (NV): ₹499. Crispy fried fish tossed in black pepper sauce
 
 ### Soups (Veg / Non-Veg)
-- Charcoal Roasted Tomato Dhaniya Ka Shorba (V): ₹119 — Roasted tomato consommé finished with coriander, served with crispy namak para
-- Spiced Hot & Sour Soup (V/NV): ₹119 / 149 — Spicy broth with cabbage, carrot, mushroom & coriander, with paneer or chicken
-- Manchow Soup (V/NV): ₹119 / 149 — Clear broth with veggies, coriander, garlic & ginger
-- Sweet Corn Soup (V/NV): ₹119 / 149 — Creamy corn broth with veggies & cilantro
+- Charcoal Roasted Tomato Dhaniya Ka Shorba (V): ₹119. Roasted tomato consommé finished with coriander, served with crispy namak para
+- Spiced Hot & Sour Soup (V/NV): ₹119 / 149. Spicy broth with cabbage, carrot, mushroom & coriander, with paneer or chicken
+- Manchow Soup (V/NV): ₹119 / 149. Clear broth with veggies, coriander, garlic & ginger
+- Sweet Corn Soup (V/NV): ₹119 / 149. Creamy corn broth with veggies & cilantro
 
 ### Salads & Sides
-- Garden Green Salad (V): ₹149 — Seasonal garden-fresh sliced vegetables served with lemon
-- Aloo Chana Chaat (V): ₹199 — Boiled chickpeas, potato, onion, green chilli, coriander & lemon juice, finished with chaat compote
-- Peanut Masala (V): ₹169 — Roasted peanuts tossed with onion, tomato, green chilli & cilantro, finished with lemon
-- Masala Papad (2 pcs) (V): ₹149 — Roasted papad topped with onion, tomato, green chilli & cilantro
-- Corn Chilli Salad (V): ₹189 — Steamed corn, onion, tomato & cilantro, topped with crispy papad
-- Roasted Papad (2 pcs) (V): ₹99 — Charcoal-roasted papad served with chutney
+- Garden Green Salad (V): ₹149. Seasonal garden-fresh sliced vegetables served with lemon
+- Aloo Chana Chaat (V): ₹199. Boiled chickpeas, potato, onion, green chilli, coriander & lemon juice, finished with chaat compote
+- Peanut Masala (V): ₹169. Roasted peanuts tossed with onion, tomato, green chilli & cilantro, finished with lemon
+- Masala Papad (2 pcs) (V): ₹149. Roasted papad topped with onion, tomato, green chilli & cilantro
+- Corn Chilli Salad (V): ₹189. Steamed corn, onion, tomato & cilantro, topped with crispy papad
+- Roasted Papad (2 pcs) (V): ₹99. Charcoal-roasted papad served with chutney
 - French Fries / Peri Peri French Fries (V): ₹149 / 169
 
 ### Wraps
-- Paneer Tikka Kathi Wrap (V): ₹189 — Paneer tikka, onion, capsicum & tomato tossed in chop masala gravy, wrapped in rumali roti, served with mint chutney
-- Chicken Tikka Kathi Wrap (NV): ₹249 — Chicken tikka, onion, capsicum & tomato tossed in chop masala gravy, wrapped in rumali roti, served with mint chutney
-- Egg Roll (NV): ₹229 — Cabbage, onion, capsicum & tomato tossed in chop masala gravy, wrapped in rumali roti, served with mint chutney
+- Paneer Tikka Kathi Wrap (V): ₹189. Paneer tikka, onion, capsicum & tomato tossed in chop masala gravy, wrapped in rumali roti, served with mint chutney
+- Chicken Tikka Kathi Wrap (NV): ₹249. Chicken tikka, onion, capsicum & tomato tossed in chop masala gravy, wrapped in rumali roti, served with mint chutney
+- Egg Roll (NV): ₹229. Cabbage, onion, capsicum & tomato tossed in chop masala gravy, wrapped in rumali roti, served with mint chutney
 
 ### Combos & Stuffed Naan
-- KJ Special Indian Meal Veg (V): ₹299 — Dal makhani, mix veg, steam rice, salad, papad, 2 roti & gulab jamun
-- KJ Special Indian Meal Non-Veg (NV): ₹349 — Butter chicken, dal makhani, steam rice, salad, papad, 2 roti & gulab jamun
-- KJ Special Chinese Combo Veg (V): ₹299 — Manchurian gravy with fried rice or hakka noodles
-- KJ Special Chinese Combo Non-Veg (NV): ₹349 — Chilli chicken gravy with fried rice or hakka noodles
-- Cheese Naan (V): ₹199 — Stuffed naan filled with paneer & cheese, onion, ginger, green chilli & coriander, served with gravy
-- Potato Onion Naan (V): ₹199 — Stuffed naan filled with potato, onion, green chilli & coriander, served with gravy
-- Gosht Keema Hari Mirch Naan (NV): ₹349 — Stuffed naan filled with minced mutton, chilli, coriander & cheese, served with gravy
-- Murgh Keema Ajwain Cheese Naan (NV): ₹299 — Stuffed naan with chicken keema cooked with Indian spices, served with gravy
+- KJ Special Indian Meal Veg (V): ₹299. Dal makhani, mix veg, steam rice, salad, papad, 2 roti & gulab jamun
+- KJ Special Indian Meal Non-Veg (NV): ₹349. Butter chicken, dal makhani, steam rice, salad, papad, 2 roti & gulab jamun
+- KJ Special Chinese Combo Veg (V): ₹299. Manchurian gravy with fried rice or hakka noodles
+- KJ Special Chinese Combo Non-Veg (NV): ₹349. Chilli chicken gravy with fried rice or hakka noodles
+- Cheese Naan (V): ₹199. Stuffed naan filled with paneer & cheese, onion, ginger, green chilli & coriander, served with gravy
+- Potato Onion Naan (V): ₹199. Stuffed naan filled with potato, onion, green chilli & coriander, served with gravy
+- Gosht Keema Hari Mirch Naan (NV): ₹349. Stuffed naan filled with minced mutton, chilli, coriander & cheese, served with gravy
+- Murgh Keema Ajwain Cheese Naan (NV): ₹299. Stuffed naan with chicken keema cooked with Indian spices, served with gravy
 
 ### All-Day Favourites
-- Aloo Parantha (V): ₹89 — Mashed potato mixed with Indian spices, stuffed in a parantha
-- Aloo Pyaaz Parantha (V): ₹99 — Aloo pyaaz stuffed parantha
-- Gobhi Parantha (V): ₹119 — Crushed cauliflower mixed with Indian spices, stuffed in a parantha
-- Paneer Parantha (V): ₹169 — Mashed paneer mixed with onion & spices, stuffed in a parantha
-- Egg Parantha (NV): ₹169 — Beaten egg with onion & spices, stuffed in a parantha
-- Masala Omelette (3 eggs) (NV): ₹169 — Street-style masala omelette with pan-toasted bread
-- Egg Bhurji (NV): ₹169 — Scrambled egg with onion, tomato & chilli
-- Plain Maggi Bowl (V): ₹99 — 2 minute mein ready Maggi with cilantro
-- Masala Veggie Maggi Bowl (V): ₹129 — Street-style masala Maggi cooked with onion, tomato, chilli & cilantro
-- Cheese Maggi Bowl (V): ₹149 — Street-style masala Maggi cooked with cheese & cilantro
+- Aloo Parantha (V): ₹89. Mashed potato mixed with Indian spices, stuffed in a parantha
+- Aloo Pyaaz Parantha (V): ₹99. Aloo pyaaz stuffed parantha
+- Gobhi Parantha (V): ₹119. Crushed cauliflower mixed with Indian spices, stuffed in a parantha
+- Paneer Parantha (V): ₹169. Mashed paneer mixed with onion & spices, stuffed in a parantha
+- Egg Parantha (NV): ₹169. Beaten egg with onion & spices, stuffed in a parantha
+- Masala Omelette (3 eggs) (NV): ₹169. Street-style masala omelette with pan-toasted bread
+- Egg Bhurji (NV): ₹169. Scrambled egg with onion, tomato & chilli
+- Plain Maggi Bowl (V): ₹99. 2 minute mein ready Maggi with cilantro
+- Masala Veggie Maggi Bowl (V): ₹129. Street-style masala Maggi cooked with onion, tomato, chilli & cilantro
+- Cheese Maggi Bowl (V): ₹149. Street-style masala Maggi cooked with cheese & cilantro
 
 ### Breads
 - Tandoori Roti (V): ₹25
 - Butter Roti (V): ₹30
 - Missi Roti (V): ₹49
-- Laccha Paratha (V): ₹69 — Ajwain / Mirchi / Pudina
+- Laccha Paratha (V): ₹69. Ajwain / Mirchi / Pudina
 - Plain Naan (V): ₹59
 - Butter Naan (V): ₹69
 - Rumali Roti (V): ₹69
@@ -203,7 +203,7 @@ Prices are in Indian rupees. Two prices mean half / full, or veg / non-veg where
 - Gulab Jamun with Ice Cream (V): ₹129
 
 ### Beverages
-- Tea (V): ₹49 — Freshly brewed kadak chai · Sugar / Jaggery (Gud)
+- Tea (V): ₹49. Freshly brewed kadak chai · Sugar / Jaggery (Gud)
 - Coffee (V): ₹79
 - Cold Coffee (V): ₹149
 - Chocolate Shake (V): ₹149
