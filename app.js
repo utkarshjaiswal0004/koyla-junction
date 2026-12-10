@@ -209,8 +209,27 @@
     }
   }
 
+  /** People arriving from the printed QR code (?src=qr) get a short welcome with the three things they usually want. */
+  function initWelcome() {
+    var dialog = document.getElementById("welcome");
+    var url = new URL(window.location.href);
+    if (!dialog || url.searchParams.get("src") !== "qr" || typeof dialog.showModal !== "function") return;
+    url.searchParams.delete("src");
+    window.history.replaceState(null, "", url);
+    dialog.showModal();
+    dialog.addEventListener("click", function (event) {
+      var closer = event.target.closest("[data-close]");
+      if (!closer && event.target !== dialog) return;
+      dialog.close();
+      var target = closer && closer.dataset.go ? document.querySelector(closer.dataset.go) : null;
+      // Wait a frame: closing the dialog returns focus, which would cancel a scroll started in the same tick.
+      if (target) window.requestAnimationFrame(function () { target.scrollIntoView({ block: "start" }); });
+    });
+  }
+
   function init() {
     initMenu();
+    initWelcome();
     initShare();
     initReveal();
     initScrollEffects();
